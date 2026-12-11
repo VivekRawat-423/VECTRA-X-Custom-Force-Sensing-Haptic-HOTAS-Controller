@@ -1,4 +1,4 @@
-![Vectra-X Logo](Docs/Logo/VECTRA-X_Logo_123.png)
+![Vectra-X Logo](Docs/Logo/VECTRA-X_Logo.png)
 
 # VECTRA-X-Custom-Force-Sensing-Haptic-HOTAS-Controller
 
