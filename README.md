@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Docs/Logo/VECTRA-X_Logo_White.png" alt="Vectra-X Logo" width="240" />
+  <img src="Docs/Logo/VECTRA-X_Logo_White.png" alt="Vectra-X Logo" width="540" />
 </p>
 
 # VECTRA-X-Custom-Force-Sensing-Haptic-HOTAS-Controller
